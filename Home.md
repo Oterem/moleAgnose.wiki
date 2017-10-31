@@ -38,8 +38,9 @@ After the metting with Assaf, we need to quantify our results. We used Dice and 
 ***
 **Date:** 13.10.17 <br/>
 We have encounted unexpected problem in presenting large images (30 MB for example) in high resolution. After "digging" in "Stack-Overflow" and Adnroid developers forums, we tried the "Glide" library for images and now we can present there images.
+***
 **Date:** 16.10.17 <br/>
-After the meeting with Assaf, we needed an alternative way to segment the mole respectivly to the user skin color.
+After the meeting with Assaf, we needed an alternative way to segment the mole respectivly to the user skin color. suggested that we will try to implement a Region Growing algoritem. We start to make a research and we find cuple of algoitems that work like region growing algoritem such as water shade, flad fill, grab cut.
  
 
 
