@@ -12,13 +12,14 @@ In this meeting we discused Assaf about the project. Back at that time we didn't
 ***
 **Date:** 18.9.17 <br/>
 New repository was created. 
-For innitial commint we wrote simple Android application for taking/loading pictures from gallery and presenting them for user. We build a basic UI. We started working the mole segment by applying static threshold and finding contours.
+For innitial commint we wrote simple Android application for taking/loading pictures from gallery and presenting them for user. We build a basic UI. We started working the mole segment by applying static threshold and finding contours. <img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/WhatsApp%20Image%202017-10-31%20at%2019.33.43.jpeg" width="30%" height="30%" />
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/WhatsApp%20Image%202017-10-31%20at%2019.34.57.jpeg" width="50%" height="50%">
 ***
 **Date:** 20.9.17 <br/>
 Seprate the Analyze process to other thread by using AsyncTask class. That meant to prevent locking the main gui while the image is process. 
 ***
 **Date:** 24.9.17 <br/>
-The static threshold was not good enough and we needed a dynamic threshold based on histogram analysis, so we plotted a histogram on demand. In addition we tried to filter the image (reduce noise such as hair and ruler marking inside the picture).
+The static threshold was not good enough and we needed a dynamic threshold based on histogram analysis, so we plotted a histogram on demand. In addition we tried to filter the image (reduce noise such as hair and ruler marking inside the picture). 
 ***
 **Date:** 25.9.17 <br/>
 Fixing some memmory leaks.
