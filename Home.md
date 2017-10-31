@@ -15,9 +15,35 @@ New repository was created.
 For innitial commint we wrote simple Android application for taking/loading pictures from gallery and presenting them for user. We build a basic UI. We started working the mole segment by applying static threshold and finding contours.
 ***
 **Date:** 20.9.17 <br/>
-Seprate the Analyze process to other thread by using AsyncTask. that meant to prevent locking the main gui while the image is process.
-
+Seprate the Analyze process to other thread by using AsyncTask class. That meant to prevent locking the main gui while the image is process. 
 ***
+**Date:** 24.9.17 <br/>
+The static threshold was not good enough and we needed a dynamic threshold based on histogram analysis, so we plotted a histogram on demand. In addition we tried to filter the image (reduce noise such as hair and ruler marking inside the picture).
+***
+**Date:** 25.9.17 <br/>
+Fixing some memmory leaks.
+***
+**Date:** 27.9.17 <br/>
+New and cool UI was added. we needed an adaptive blur to reduce "noisy" contours so we deleted contours with small area (>300 and bounded the number of iterations). In addition, we have noticed that in the process of taking pictures, we capture some "noisy" natural elements (all other  objects that captured in addition to the user skin) that caused bad segments. At first, we tried to develop a human skin detector but it was too hard because of the huge color ranges of human skin. Then we decided to add an image crop and zoom mechanism to eliminate unwanted objects.
+***
+### Meeting
+**Date:** 4.10.17 <br/>
+**Time:** 9:00<br/>
+**Location:** Assaf's office at the Hebrew University. <br/>
+**Attendees:** Assaf Spanier, Shai Lehmann, Omri Terem. <br/>
+In this meeting we presented Assaf our progress. [Here](https://github.com/Oterem/moleAgnose/blob/master/Material/docs/%D7%A1%D7%99%D7%9B%D7%95%D7%9D%20%D7%A4%D7%92%D7%99%D7%A9%D7%94%20-%204.10.17.pdf) lis the sum up of that meeting. 
+***
+**Date:** 8.10.17 <br/>
+After the metting with Assaf, we need to quantify our results. We used Dice and Jaccard scales to get a result for our code. In order to fast things up, we wrote a script in Python that upload images and analyze them using our code. after that, analying the result images Using Matlab for producing Dice and Jaccard scales. The final report can be found [Here](https://github.com/Oterem/moleAgnose/blob/master/Material/docs/%D7%91%D7%93%D7%99%D7%A7%D7%AA%20%D7%90%D7%99%D7%9B%D7%95%D7%AA%20%D7%A2%D7%99%D7%91%D7%95%D7%93%20%D7%AA%D7%9E%D7%95%D7%A0%D7%94%20%D7%91%D7%93%D7%92%D7%A9%20%D7%A2%D7%9C%20%D7%A1%D7%92%D7%9E%D7%A0%D7%98.pdf)
+***
+
+
+
+
+
+
+
+
 
 
 
