@@ -40,8 +40,10 @@ After the metting with Assaf, we need to quantify our results. We used Dice and 
 We have encounted unexpected problem in presenting large images (30 MB for example) in high resolution. After "digging" in "Stack-Overflow" and Adnroid developers forums, we tried the "Glide" library for images and now we can present there images.
 ***
 **Date:** 16.10.17 <br/>
-After the meeting with Assaf, we needed an alternative way to segment the mole respectivly to the user skin color. suggested that we will try to implement a Region Growing algoritem. We start to make a research and we find cuple of algoitems that work like region growing algoritem such as water shade, flad fill, grab cut.
- 
+After the meeting with Assaf, we needed an alternative way to segment the mole respectivly to the user skin color. Assaf suggested that we will try to implement the Region Growing algorithm. We learned about few algorithms that can provide us our desired result for region growing algorithm such as watershed, flood fill and grab cut. For start, we needed to sample skin and mole coordinates, and extract the RBG values. after that, use there RBG values to find out the color differences and segement accordingly.
+ ***
+**Date:** 19.10.17 <br/>
+After the implementation of Region Growing, we got better resuts in segmenting the mole. Full report can found [Here](https://github.com/Oterem/moleAgnose/blob/master/Material/docs/%D7%91%D7%93%D7%99%D7%A7%D7%AA%20%D7%91%D7%99%D7%A6%D7%95%D7%A2%20%D7%A1%D7%92%D7%9E%D7%A0%D7%98%20%D7%A2%D7%9C%20%D7%99%D7%93%D7%99%20%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9D%20Region%20growing.pdf)
 
 
 
