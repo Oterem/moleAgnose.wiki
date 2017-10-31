@@ -25,7 +25,10 @@ The static threshold was not good enough and we needed a dynamic threshold based
 Fixing some memmory leaks.
 ***
 **Date:** 27.9.17 <br/>
-New and cool UI was added. we needed an adaptive blur to reduce "noisy" contours so we deleted contours with small area (>300 and bounded the number of iterations). In addition, we have noticed that in the process of taking pictures, we capture some "noisy" natural elements (all other  objects that captured in addition to the user skin) that caused bad segments. At first, we tried to develop a human skin detector but it was too hard because of the huge color ranges of human skin. Then we decided to add an image crop and zoom mechanism to eliminate unwanted objects.
+New and cool UI was added. we needed an adaptive blur to reduce "noisy" contours so we deleted contours with small area (>300 and bounded the number of iterations). In addition, we have noticed that in the process of taking pictures, we capture some "noisy" natural elements (all other  objects that captured in addition to the user skin) that caused bad segments. At first, we tried to develop a human skin detector but it was too hard because of the huge color ranges of human skin. Then we decided to add an image crop and zoom mechanism to eliminate unwanted objects.<br/>
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171031-205935.png" width="30%" height="30%" /><br/>
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/WhatsApp%20Image%202017-10-31%20at%2019.37.28.jpeg" width="50%" height="50%" />
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/WhatsApp%20Image%202017-10-31%20at%2019.37.29%20(1).jpeg" width="50%" height="50%" />
 ***
 ### Meeting
 **Date:** 4.10.17 <br/>
