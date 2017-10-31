@@ -36,6 +36,12 @@ In this meeting we presented Assaf our progress. [Here](https://github.com/Otere
 **Date:** 8.10.17 <br/>
 After the metting with Assaf, we need to quantify our results. We used Dice and Jaccard scales to get a result for our code. In order to fast things up, we wrote a script in Python that upload images and analyze them using our code. after that, analying the result images Using Matlab for producing Dice and Jaccard scales. The final report can be found [Here](https://github.com/Oterem/moleAgnose/blob/master/Material/docs/%D7%91%D7%93%D7%99%D7%A7%D7%AA%20%D7%90%D7%99%D7%9B%D7%95%D7%AA%20%D7%A2%D7%99%D7%91%D7%95%D7%93%20%D7%AA%D7%9E%D7%95%D7%A0%D7%94%20%D7%91%D7%93%D7%92%D7%A9%20%D7%A2%D7%9C%20%D7%A1%D7%92%D7%9E%D7%A0%D7%98.pdf)
 ***
+**Date:** 13.10.17 <br/>
+We have encounted unexpected problem in presenting large images (30 MB for example) in high resolution. After "digging" in "Stack-Overflow" and Adnroid developers forums, we tried the "Glide" library for images and now we can present there images.
+**Date:** 16.10.17 <br/>
+After the meeting with Assaf, we needed an alternative way to segment the mole respectivly to the user skin color.
+ 
+
 
 
 
