@@ -15,6 +15,9 @@ New repository was created.
 For innitial commint we wrote simple Android application for taking/loading pictures from gallery and presenting them for user. We build a basic UI. We started working the mole segment by applying static threshold and finding contours.
 ***
 **Date:** 20.9.17 <br/>
+Seprate the Analyze process to other thread by using AsyncTask. that meant to prevent locking the main gui while the image is process.
+
+***
 
 
 
