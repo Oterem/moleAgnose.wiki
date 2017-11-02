@@ -62,6 +62,9 @@ We need to extract mole features such as assymetry,border,color etc. At this poi
 **Attendees:** Assaf Spanier, Shai Lehmann, Omri Terem. <br/>
 In this meeting we reported our prgress and decided about the next phase. Full report can be found [Here.](https://github.com/Oterem/moleAgnose/blob/master/Material/docs/%D7%A1%D7%99%D7%9B%D7%95%D7%9D%20%D7%A4%D7%92%D7%99%D7%A9%D7%94%20-%201.11.17.pdf)
 ***
+**Date:** 1.11.17 <br/>
+After the meeting, we began to learn about the Chan-Vese algorithm throught Youtube videos and other websites and slidshows on the internet. Unfortunately we didn't understand how this algorithm works and implemented (apparenlty it is related to energy and derivitives). We updated Assaf and a Skype meeting was schedueled for 2.11.17 21:00.
+***
 
 
 
