@@ -48,11 +48,16 @@ After the meeting with Assaf, we needed an alternative way to segment the mole r
  ***
 **Date:** 19.10.17 <br/>
 After the implementation of Region Growing, we got better resuts in segmenting the mole. Full report can found [Here](https://github.com/Oterem/moleAgnose/blob/master/Material/docs/%D7%91%D7%93%D7%99%D7%A7%D7%AA%20%D7%91%D7%99%D7%A6%D7%95%D7%A2%20%D7%A1%D7%92%D7%9E%D7%A0%D7%98%20%D7%A2%D7%9C%20%D7%99%D7%93%D7%99%20%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9D%20Region%20growing.pdf)
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/WhatsApp%20Image%202017-10-31%20at%2019.37.30%20(1).jpeg" height="20%" width="20%"/>
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/WhatsApp%20Image%202017-10-31%20at%2019.37.31.jpeg" height="20%" width="20%" />
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/WhatsApp%20Image%202017-10-31%20at%2019.37.34%20(1).jpeg" height="20%" width="20%"/>
  ***
 End of retrospective reports.
  ***
 **Date:** 30.10.17 <br/>
-We need to extract mole features such as assymetry,border,color etc. At this point our segment produce a binary image so we used a bitwise_and operation we get the segmented mole in full color to analysis.
+We need to extract mole features such as assymetry,border,color etc. At this point our segment produce a binary image so we used a bitwise_and operation we get the segmented mole in full color to analysis.<br/>
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/WhatsApp%20Image%202017-10-31%20at%2019.37.43%20(1).jpeg" height="20%" width="20%"/>
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/WhatsApp%20Image%202017-10-31%20at%2019.37.43.jpeg" height="20%" width="20%"/>
 
 ***
 ### Meeting
