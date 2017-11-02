@@ -65,6 +65,9 @@ In this meeting we reported our prgress and decided about the next phase. Full r
 **Date:** 1.11.17 <br/>
 After the meeting, we began to learn about the Chan-Vese algorithm throught Youtube videos and other websites and slidshows on the internet. Unfortunately we didn't understand how this algorithm works and implemented (apparenlty it is related to energy and derivitives). We updated Assaf and a Skype meeting was schedueled for 2.11.17 21:00.
 ***
+**Date:** 2.11.17 <br/>
+After the Skype conversation, Assaf will keep investigate about the Chan-Vese algorithm. At the mean time, we will try the Super-Pixel method combining bilateral blur.
+***
 
 
 
