@@ -73,6 +73,10 @@ After the meeting, we began to learn about the Chan-Vese algorithm throught Yout
 **Date:** 2.11.17 <br/>
 After the Skype conversation, Assaf will keep investigate about the Chan-Vese algorithm. At the mean time, we will try the Super-Pixel method combining bilateral blur.
 ***
+**Date:** 3.11.17 <br/>
+We investigated the SuperPixel algorithm in OpenCV. The good news are that this algorithm exists in OpenCV. The bad news are that this particular algorithm is not part of the built-in libraries (we need the Ximgproc library) and we need to recompile OpenCV with it's extra modules as desctibed [Here](https://github.com/opencv/opencv_contrib). At the mean time, no luck with this task..
+***
+
 
 
 
