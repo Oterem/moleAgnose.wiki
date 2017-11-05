@@ -77,7 +77,7 @@ After the Skype conversation, Assaf will keep investigate about the Chan-Vese al
 We investigated the SuperPixel algorithm in OpenCV. The good news are that this algorithm exists in OpenCV. The bad news are that this particular algorithm is not part of the built-in libraries (we need the Ximgproc library) and we need to recompile OpenCV with it's extra modules as desctibed [Here](https://github.com/opencv/opencv_contrib). At the mean time, no luck with this task..
 ***
 **Date:** 5.11.17 <br/>
-Due to difficulties merging the external library Ximgproc, we decided that for the sake of the resarch part in out project, we will try to use Python and segment the images based on what Assaf suggested - Slic and Superpixel. So far we have managed to create a super pixel. Our next goal is to mask all the other unwanted pixels and produce a binary image for testing based on the ISIC data base. An example of what we acheived today is this superpixel:<br/>
+Due to difficulties merging the external library Ximgproc, we decided that for the sake of the resarch part in out project, we will try to use Python and segment the images based on what Assaf suggested - Slic and Superpixel. So far we have managed to create a super pixel. Our next goal is to mask all the other unwanted pixels and produce a binary image for testing based on the ISIC data base. An example of what we achieved today is this superpixel:<br/>
 <img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/superPixel.PNG" height="100%" width="100%"/> 
 
 
