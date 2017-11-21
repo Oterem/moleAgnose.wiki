@@ -87,7 +87,12 @@ So finally we have managed to segment the super pixel. Full report can be found 
 After the short meeting in Assaf's office on wednesday, we are focusing on extracting mole features. Our goal now is to get numeric values about the mole (roundness, color, assymetry).
 ***
 **Date:** 21.11.17 <br/>
-We have succeeded in quantify the "roundess" of a mole. First we needed to find the minimal enclosing circle of the mole. Then comapre that circle to the mole using the built-in function "matchShape()" providing these two shapes. The less the number is, the more similar the shapes. In other words - dangerous moles can be "less round" so we want to detect how "round" is the suspicious mole as part of our diagonse. 
+We have succeeded in quantify the "roundess" of a mole. First we needed to find the minimal enclosing circle of the mole. Then comapre that circle to the mole using the built-in function "matchShape()" providing these two shapes. The less the number is, the more similar the shapes. In other words - dangerous moles can be "less round" so we want to detect how "round" is the suspicious mole as part of our diagonse. <br/>
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171121-180005.png" height="20%" width="20%"/> 
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171121-180020.png" height="20%" width="20%"/> 
+
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171121-180037.png" height="20%" width="20%"/> 
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171121-180136.png" height="20%" width="20%"/> 
 
 
 
