@@ -85,7 +85,9 @@ So finally we have managed to segment the super pixel. Full report can be found 
 ***
 **Date:** 19.11.17 <br/>
 After the short meeting in Assaf's office on wednesday, we are focusing on extracting mole features. Our goal now is to get numeric values about the mole (roundness, color, assymetry).
-
+***
+**Date:** 21.11.17 <br/>
+We have succeeded in quantify the "roundess" of a mole. first we needed to find the minimal enclosing circle of the mole. that comapre that circle to the mole using the built-in function "matchShape()" providing these two shapes. The less the number is, the more similar the shapes. In other words - dangerous moles can be "less round" so we want to detect how "round" is the suspicious mole as part of our diagonse. 
 
 
 
