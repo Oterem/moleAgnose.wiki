@@ -92,8 +92,16 @@ We have succeeded in quantify the "roundess" of a mole. First we needed to find 
 <img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171121-180020.png" height="20%" width="20%"/> 
 
 <img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171121-180037.png" height="20%" width="20%"/> 
-<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171121-180136.png" height="20%" width="20%"/> 
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171121-180136.png" height="20%" width="20%"/><br/>
 
+***
+### Meeting<br/>
+**Date:** 4.12.17 <br/>
+**Time:** 14:30<br/>
+**Location:** Dr. Merims's office, Sharet institute of oncology, Hadassah Ein Karem hospital. <br/>
+**Attendees:** Dr. Sharon Merims, Shai Lehmann, Omri Terem. <br/>
+In this meeting we needed to get a medical professional opinion and advices. Full report can be found [Here.](https://github.com/Oterem/moleAgnose/blob/master/Material/docs/%D7%A1%D7%99%D7%9B%D7%95%D7%9D%20%D7%A4%D7%92%D7%99%D7%A9%D7%94%20-%204.12.17.pdf)<br/>
+***
 
 
 
