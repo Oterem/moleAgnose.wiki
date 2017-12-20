@@ -102,7 +102,8 @@ We have succeeded in quantify the "roundess" of a mole. First we needed to find 
 **Attendees:** Dr. Sharon Merims, Shai Lehmann, Omri Terem. <br/>
 In this meeting we needed to get a medical professional opinion and advices. Full report can be found [Here.](https://github.com/Oterem/moleAgnose/blob/master/Material/docs/%D7%A1%D7%99%D7%9B%D7%95%D7%9D%20%D7%A4%D7%92%D7%99%D7%A9%D7%94%20-%204.12.17.pdf)<br/>
 ***
-
+**Date:** 17.12.17 <br/>
+We are now aimting for the asymmetry calculation. For that, we need to splitthe blob into two blobs based on major and minor axis. At that momment when have succeeded rotate the blob using rotation matrix.
 
 
 
