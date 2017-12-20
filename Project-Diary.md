@@ -107,6 +107,9 @@ We are now aimting for the asymmetry calculation. For that, we need to splitthe 
 <img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/colored%20blob.png" height="30%" width="30%"/>
 <img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171220-092909.png" height="30%" width="30%"/>  
 <img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171220-093028.png" height="30%" width="30%"/>
+***
+**Date:** 18.12.17 <br/>
+After the rotation we are facing some problems - the blob (which is a set of points) does not map according the rotation, meaning we see the rotation, but in fact the points didn't remapped to their new position. We need to remap the point according the rotation in order to continue with the asymmetry calculations.
 
 
 
