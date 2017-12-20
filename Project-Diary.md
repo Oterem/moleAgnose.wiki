@@ -104,9 +104,9 @@ In this meeting we needed to get a medical professional opinion and advices. Ful
 ***
 **Date:** 17.12.17 <br/>
 We are now aimting for the asymmetry calculation. For that, we need to splitthe blob into two blobs based on major and minor axis. At that momment when have succeeded rotate the blob using rotation matrix. Exapmle of this rotation:<br/>
-<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171220-093019.png" height="20%" width="20%"/>
-<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171220-092909.png" height="20%" width="20%"/>  
-<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171220-093028.png" height="20%" width="20%"/>
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/colored%20blob.png" height="30%" width="30%"/>
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171220-092909.png" height="30%" width="30%"/>  
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/Screenshot_20171220-093028.png" height="30%" width="30%"/>
 
 
 
