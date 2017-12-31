@@ -110,7 +110,21 @@ We are now aimting for the asymmetry calculation. For that, we need to splitthe 
 ***
 **Date:** 18.12.17 <br/>
 After the rotation we are facing some problems - the blob (which is a set of points) does not map according the rotation, meaning we see the rotation, but in fact the points didn't remapped to their new position. We need to remap the point according the rotation in order to continue with the asymmetry calculations.
-
+***
+**Date:** 20.12.17 <br/>
+After the meeting we now  start to read and learn more about PCA - principal component analysis.
+***
+**Date:** 21.12.17 <br/>
+We are having some issues with the PCA on OpenCV. So far, no success.
+***
+**Date:** 22.12.17 <br/>
+As part of using PCA, the correlation matrix should be an output but we are no certin if this output of correct. We have generated that matrix by ourselves (compuring covariance and correlation), and again we got unexpected results.
+***
+**Date:** 24.12.17 <br/>
+We are trying different approach for getting the mole orientation. 
+***
+**Date:** 31.12.17 <br/>
+Finally a partial success - we managed to find the axes of the mole and draw them. The next mission is to divide the mole into two parts based on the X-axis and Y-axis.
 
 
 
