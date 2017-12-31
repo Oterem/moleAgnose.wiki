@@ -124,7 +124,10 @@ As part of using PCA, the correlation matrix should be an output but we are no c
 We are trying different approach for getting the mole orientation. 
 ***
 **Date:** 31.12.17 <br/>
-Finally a partial success - we managed to find the axes of the mole and draw them. The next mission is to divide the mole into two parts based on the X-axis and Y-axis.
+Finally a partial success - we managed to find the axes of the mole and draw them. The next mission is to divide the mole into two parts based on the X-axis and Y-axis.<br/>
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/mole%20axes.jpeg" height="30%" width="30%"/>
+
+
 
 
 
