@@ -111,6 +111,13 @@ We are now aimting for the asymmetry calculation. For that, we need to splitthe 
 **Date:** 18.12.17 <br/>
 After the rotation we are facing some problems - the blob (which is a set of points) does not map according the rotation, meaning we see the rotation, but in fact the points didn't remapped to their new position. We need to remap the point according the rotation in order to continue with the asymmetry calculations.
 ***
+### Meeting<br/>
+**Date:** 20.12.17 <br/>
+**Time:** 11:45<br/>
+**Location:** Assaf's office at the College. <br/>
+**Attendees:** Dr. Assaf Spanier, Shai Lehmann, Omri Terem. <br/>
+Full report can be found [Here.](https://github.com/Oterem/moleAgnose/blob/master/Material/docs/%D7%A1%D7%99%D7%9B%D7%95%D7%9D%20%D7%A4%D7%92%D7%99%D7%A9%D7%94%20-%2020.12.17.pdf)<br/>
+***
 **Date:** 20.12.17 <br/>
 After the meeting we now  start to read and learn more about PCA - principal component analysis.
 ***
