@@ -133,6 +133,14 @@ We are trying different approach for getting the mole orientation.
 **Date:** 31.12.17 <br/>
 Finally a partial success - we managed to find the axes of the mole and draw them. The next mission is to divide the mole into two parts based on the X-axis and Y-axis.<br/>
 <img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/mole%20axes.jpeg" height="30%" width="30%"/>
+***
+### Meeting<br/>
+**Date:** 10.1.18 <br/>
+**Time:** 11:00<br/>
+**Location:** Assaf's office at the College. <br/>
+**Attendees:** Dr. Assaf Spanier, Shai Lehmann, Omri Terem. <br/>
+Full report can be found [Here.](https://github.com/Oterem/moleAgnose/blob/master/Material/docs/%D7%A1%D7%99%D7%9B%D7%95%D7%9D%20%D7%A4%D7%92%D7%99%D7%A9%D7%94%20-%2010.1.2018.pdf)<br/>
+
 
 
 
