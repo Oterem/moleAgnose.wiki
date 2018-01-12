@@ -140,7 +140,10 @@ Finally a partial success - we managed to find the axes of the mole and draw the
 **Location:** Assaf's office at the College. <br/>
 **Attendees:** Dr. Assaf Spanier, Shai Lehmann, Omri Terem. <br/>
 Full report can be found [Here.](https://github.com/Oterem/moleAgnose/blob/master/Material/docs/%D7%A1%D7%99%D7%9B%D7%95%D7%9D%20%D7%A4%D7%92%D7%99%D7%A9%D7%94%20-%2010.1.2018.pdf)<br/>
-
+***
+**Date:** 12.1.18 <br/>
+We have fixed a bug while converting a contour into a list of points - all we did is verify the biggest contour index before converting it to a lisr of points. In addition we added an icon launcher. Next task is to seperate the segmentation and features extraction into two seperate thread to increase performances
+***
 
 
 
