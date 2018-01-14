@@ -144,6 +144,8 @@ Full report can be found [Here.](https://github.com/Oterem/moleAgnose/blob/maste
 **Date:** 12.1.18 <br/>
 We have fixed a bug while converting a contour into a list of points - all we did is verify the biggest contour index before converting it to a lisr of points. In addition we added an icon launcher. Next task is to seperate the segmentation and features extraction into two seperate thread to increase performances
 ***
+**Date:** 14.1.18 <br/>
+We have seperated the segmentation and the feature extraction tasks into two thread. We used the AsyncTask class in android and implemented other functions according our needs
 
 
 
