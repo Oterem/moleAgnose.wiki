@@ -146,8 +146,12 @@ We have fixed a bug while converting a contour into a list of points - all we di
 ***
 **Date:** 14.1.18 <br/>
 We have seperated the segmentation and the feature extraction tasks into two thread. We used the AsyncTask class in android and implemented other functions according our needs
-
-
+***
+**Date:** 1.2.18 <br/>
+We conculded that we need to extract features using web service, because we need a python code for that and it is much easier that using android's opencv. Assaf suggested pythonanywhere and web2py services. We will keep check for these services.
+***
+**Date:** 10.2.18 <br/>
+We will try using AWS for feature extraction. we can use S3 (simple storage service) by amazon, upload an image (in our case, a binary image), and invoke a python code that its input will be that image. The results will return as JSON to the android device.
 
 
 
