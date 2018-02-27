@@ -152,6 +152,9 @@ We conculded that we need to extract features using web service, because we need
 ***
 **Date:** 10.2.18 <br/>
 We will try using AWS for feature extraction. we can use S3 (simple storage service) by amazon, upload an image (in our case, a binary image), and invoke a python code that its input will be that image. The results will return as JSON to the android device.
+***
+**Date:** 25.2.18 <br/>
+We are  focusing on writing code for asymmetry calculation. We are trying to divide the image into two parts and them use MSE (mean standard error) and SSIM (structural similarity) to generate a number of asymmetry
 
 
 
