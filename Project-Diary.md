@@ -155,7 +155,8 @@ We will try using AWS for feature extraction. we can use S3 (simple storage serv
 ***
 **Date:** 25.2.18 <br/>
 We are  focusing on writing code for asymmetry calculation. We are trying to divide the image into two parts and them use MSE (mean standard error) and SSIM (structural similarity) to generate a number of asymmetry
-
+**Date:** 23.3.18 <br/>
+We create a pyhton virtual env zip file from Ec2 (AMAZON LINUX) with OpenCV and imgDiff. after uplode the zip file with some code as lambda fuction we find out that some OpenCV fuction dosent work and the imgDiff library doesn't work at all. still unclear if it passible to use lambda function for asymmetry
 
 
 
