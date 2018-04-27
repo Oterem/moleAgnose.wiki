@@ -159,5 +159,14 @@ We are  focusing on writing code for asymmetry calculation. We are trying to div
 **Date:** 23.3.18 <br/>
 We create a pyhton virtual env zip file from Ec2 (AMAZON LINUX) with OpenCV and imgDiff. after uplode the zip file with some code as lambda function we find out that some OpenCV function dosent work and the imgDiff library doesn't work at all. still unclear if it passible to use lambda function for asymmetry
 ***
-
+**Date:** 14.4.18 <br/>
+After we put alot of efforts to try build an lambda function with OpenCV and imgDiff, We decided to write asymmetry calculation offline code to examine the results offline. We built a python code and script that runs over 2000 pictures and extract the asymmetry results to excel table.
+***
+### Meeting<br/>
+**Date:** 15.4.18 <br/>
+**Time:** 18:00<br/>
+**Location:** Assaf's office at the College. <br/>
+**Attendees:** Dr. Assaf Spanier, Shai Lehmann, Omri Terem. <br/>
+We present the asymmetry results table to assaf and we try to understand a threshold for dangerous asymmetry but we couldn't find clear pattern. because of that we decided with Dr Spanier‏ to examine to use deep learning insted opencv 
+***
 
