@@ -167,6 +167,32 @@ After we put alot of efforts to try build an lambda function with OpenCV and img
 **Time:** 18:00<br/>
 **Location:** Assaf's office at the College. <br/>
 **Attendees:** Dr. Assaf Spanier, Shai Lehmann, Omri Terem. <br/>
-We present the asymmetry results table to assaf and we try to understand a threshold for dangerous asymmetry but we couldn't find clear pattern. because of that we decided with Dr Spanier‏ to examine to use deep learning insted opencv 
+We present the asymmetry results table to assaf and we try to understand a threshold for dangerous asymmetry but we couldn't find clear pattern. because of that we decided with Dr Spanier‏ to examine to use deep learning instead opencv 
 ***
+**Date:** 20.4.18 <br/>
+We are checking about tensorflow. we are trying to get a working classifier.
+***
+**Date:** 30.4.18 <br/>
+We have managed to create a tensorflow classifier and currently trying to understand how effective it is.
+***
+**Date:** 2.5.18 <br/>
+At the mean time we have a classifer and we want to upload it to the AWS cloud and create a lambda function that its input will be an image uploaded from the android device.
+***
+**Date:** 10.5.18 <br/>
+We are unable to create the aws lambda with the needed packages. so far no luck.
+***
+**Date:** 14.5.18 <br/>
+After reading about it, we are able to upload needed python packages and now we need to set the aws credenatials.
+***
+**Date:** 15.5.18 <br/>
+We have a working aws lambda function that an upload event is its input and can produce a diagnose.
+***
+**Date:** 20.5.18 <br/>
+Our main work is to improve the UI. working on it.
+***
+**Date:** 27.5.18 <br/>
+Our main work is to improve the UI. working on it.
+***
+
+
 
