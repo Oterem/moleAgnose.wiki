@@ -191,7 +191,14 @@ We have a working aws lambda function that an upload event is its input and can 
 Our main work is to improve the UI. working on it.
 ***
 **Date:** 27.5.18 <br/>
-Our main work is to improve the UI. working on it.
+We have built a new complete redesign UI based on design language.<br/>
+<img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/newUI_Screenshot.png?raw=true" height="45%" width="45%"/><br/>
+Now we need to connect the functionality to the new design
+and to add new abilities for the Application such as write the diagnose on the picture as water mark and save it to device memory and use it to show the diagnosis history of the user
+
+***
+**Date:** 3.6.18 <br/>
+We have built a new redi
 ***
 
 
