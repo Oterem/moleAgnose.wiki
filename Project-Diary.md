@@ -198,10 +198,10 @@ and to add new abilities for the Application such as write the diagnose on the p
 
 ***
 **Date:** 3.6.18 <br/>
-We finished to Integrate the open Camera/Gallery and AWS functionality to the new UI
+We finished to Integrate the open Camera/Gallery and AWS functionality to the new UI.<br/>
 Now when the user get diagnose the app write it to the picture as water mark and save it to user phone memory for history.
 and we add a lot new features:
-1. PopUp diagnose dialog.
+1. [Popup diagnose dialog.](https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/popup_diagnose_dialogs.png?raw=true)
 2. Functionality to tell about us button.
 3. Important links page.
 4. History page with animated gallery view.
