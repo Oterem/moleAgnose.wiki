@@ -191,14 +191,21 @@ We have a working aws lambda function that an upload event is its input and can 
 Our main work is to improve the UI. working on it.
 ***
 **Date:** 27.5.18 <br/>
-We have built a new complete redesign UI based on design language.<br/>
+We have built a new complete redesign UI based on [Material design](https://material.io/design/) language.<br/>
 <img src="https://github.com/Oterem/moleAgnose/blob/master/Material/Pics/Application%20screenshots/newUI_Screenshot.png?raw=true" height="45%" width="45%"/><br/>
 Now we need to connect the functionality to the new design
 and to add new abilities for the Application such as write the diagnose on the picture as water mark and save it to device memory and use it to show the diagnosis history of the user
 
 ***
 **Date:** 3.6.18 <br/>
-We have built a new redi
+We finished to Integrate the open Camera/Gallery and AWS functionality to the new UI
+Now when the user get diagnose the app write it to the picture as water mark and save it to user phone memory for history.
+and we add a lot new features:
+1. PopUp diagnose dialog.
+2. Functionality to tell about us button.
+3. Important links page.
+4. History page with animated gallery view.
+5. Important links page get updates from aws.
 ***
 
 
