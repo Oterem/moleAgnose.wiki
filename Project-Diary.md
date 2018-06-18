@@ -208,6 +208,6 @@ and we add a lot new features:
 4. History page with animated gallery view.
 5. Important links page get updates from aws.
 ***
-
-
+**Date:** 10.6.18 <br/>
+We configured S3 buckets to auto delete objects (images and JSONs)
 
